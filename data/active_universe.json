@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T08:36:32+0800",
+  "generated_at": "2027-01-01T08:53:45+0800",
   "source": "official_live",
   "twse_url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
   "tpex_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-  "twse_as_of": "2026-12-30",
-  "tpex_as_of": "2026-12-30",
-  "official_as_of": "2026-12-30",
-  "twse_count": 1096,
+  "twse_as_of": "2026-12-31",
+  "tpex_as_of": "2026-12-31",
+  "official_as_of": "2026-12-31",
+  "twse_count": 1095,
   "tpex_count": 906,
-  "official_active_size": 2002,
+  "official_active_size": 2001,
   "twse_ids": [
     "1101",
     "1102",
@@ -894,7 +894,6 @@
     "6670",
     "6671",
     "6672",
-    "6674",
     "6689",
     "6691",
     "6695",
@@ -3561,7 +3560,6 @@
     "6670",
     "6671",
     "6672",
-    "6674",
     "6679",
     "6680",
     "6683",
@@ -4020,5 +4018,5 @@
     "9960",
     "9962"
   ],
-  "ids_checksum": "sha256:07dde7548882cd210dad843b58c89aaf3065d189aa724c8e97fdfc82e06c0677"
+  "ids_checksum": "sha256:1342e8b4bb9c99bfb9efe04933b0120a0adaf597ae14921915e305c6466cafab"
 }
